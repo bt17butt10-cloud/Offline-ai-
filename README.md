@@ -44,7 +44,7 @@ Hardware & Performance Notes
 ```Running a 1.5B parameter model on CPU-only hardware (such as a laptop with 8GB RAM and integrated graphics) works, though response generation takes longer and uses noticeable memory. Close heavy background applications and extra browser tabs while running inference, and lower max_new_tokens if faster replies are needed.```
 License
 ```This project is licensed under the MIT License — see the LICENSE file for details.```
-A
+
 
 
 
