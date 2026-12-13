@@ -1,4 +1,4 @@
-<img width="404" height="246" alt="image" src="https://github.com/user-attachments/assets/60c7bc2b-6f15-44d7-9839-046951dca521" /># Offline Q&A AI (Qwen 2.5 1.5B + LoRA)
+Offline Q&A AI (Qwen 2.5 1.5B + LoRA)
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)
