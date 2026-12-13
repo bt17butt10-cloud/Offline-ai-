@@ -30,8 +30,7 @@ A local question-answering assistant built by fine-tuning **Qwen/Qwen2.5-1.5B-In
 
 ### Clone the Repository
 ```bash
-git clone [https://github.com/bt17butt10-cloud/Offline-ai-.git](https://github.com/bt17butt10-cloud/Offline-ai-.git)
-cd Offline-ai- 
+git clone https://github.com/bt17butt10-cloud/Offline-ai-.git
 ```
 Quick Start
 Prerequisites
